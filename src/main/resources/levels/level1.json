@@ -1,0 +1,39 @@
+{
+  "tiles": [
+    "###########",
+    "#..T#E#T..#",
+    "#.###L###.#",
+    "#.D.....D.#",
+    "#.#K.?.K#.#",
+    "###..C..###",
+    "#T#K...K#T#",
+    "#.D.....D.#",
+    "#.#.###.#.#",
+    "#.#..T..#.#",
+    "###########"
+  ],
+  "legend": { "#":"WALL", ".":"FREE", "E":"EXIT"},
+  "entities": [
+    { "type": "INFO", "x": 5, "y": 4, "text":"Find all treasures!" },
+
+    { "type": "KEY", "x": 3, "y": 4, "color": "YELLOW" },
+    { "type": "KEY", "x": 3, "y": 6, "color": "YELLOW" },
+    { "type": "KEY", "x": 7, "y": 4, "color": "GREEN" },
+    { "type": "KEY", "x": 7, "y": 6, "color": "GREEN" },
+
+    { "type": "DOOR", "x": 2, "y": 3, "color": "GREEN" },
+    { "type": "DOOR", "x": 2, "y": 7, "color": "GREEN" },
+    { "type": "DOOR", "x": 8, "y": 3, "color": "YELLOW" },
+    { "type": "DOOR", "x": 8, "y": 7, "color": "YELLOW" },
+
+    { "type": "TREASURE", "x": 3, "y": 1 },
+    { "type": "TREASURE", "x": 7, "y": 1 },
+    { "type": "TREASURE", "x": 1, "y": 6 },
+    { "type": "TREASURE", "x": 9, "y": 6 },
+    { "type": "TREASURE", "x": 5, "y": 9 },
+
+    { "type": "EXIT_LOCK", "x": 5, "y": 2 },
+
+    { "type": "CHAP", "x": 5, "y": 5 }
+  ]
+}

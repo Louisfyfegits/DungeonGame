@@ -1,0 +1,131 @@
+{
+  "tiles": [
+    ",,,,,,,,,,,,,,,,#############,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,#..OO.E.OO..#,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,#..OO...OO..#,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,#..OOOOOOO..#,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,#..OOOOOOO..#,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,#.....K.....#,,,,,,,,,,",
+    ",,,,,,,,,#####,,#...........#,,,#####,,",
+    ",,,,,,,,,#...####...........#####...#,,",
+    ",,,,,,,,,#TP....D.....M.....D.....PT#,,",
+    ",,,,,,,,,#...####...........#####...#,,",
+    ",,,,,,,,,#####K................K#####,,",
+    ",,,,,,,,,,,,,#......OODOO.......#,,,,,,",
+    ",,,,,,,,,,,,,#......O.K.O.......#,,,,,,",
+    ",#############......O.C.O.M.....#,,,,,,",
+    "##i#iiiiiiii.#.M....O.?.O.......#,,,,,,",
+    "#.iiiiiiiiii.#......OOOOO.......#,,,,,,",
+    "#Kiii#iiiiii.#..................#######",
+    "#.ii#iiiiiii.D..M...........M...#.R.R.#",
+    "##iiiiiiiiii.#........M.........D.RTRK#",
+    ",#iiiiiiiiii.#..................#.R.R.#",
+    ",#iiii#Tiiii.#..................#######",
+    ",#############..................#,,,,,,",
+    ",,,,,,,,,,,,,#.....###D###......#,,,,,,",
+    ",,,,,,,,,,,,,#.....#ggggg#......#,,,,,,",
+    ",,,,,,,,,,,,,#######gg?gg########,,,,,,",
+    ",,,,,,,,,,,,,,,,,,,#ggggg#,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,,,,#Kgggg#,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,,,,#ggggg#,,,,,,,,,,,,,",
+    ",,,,,,,,,,,,,,,,,,,#######,,,,,,,,,,,,,"
+  ]
+  ,
+
+"legend": { "#":"WALL", ".":"FREE", "E":"EXIT", "i": "ICE", "g": "GRASS", "O": "OBSIDIAN", ",": "BLACK"},
+  "entities": [
+    { "type": "INFO", "x": 22, "y": 14, "text":"Search the map to find all treasures!" },
+    { "type": "INFO", "x": 12, "y": 16, "text":"The floor in here is slippery, slide across to reach the other side" },
+    { "type": "INFO", "x": 22, "y": 24, "text":"It seems like the chip may be hidden somewhere in the grass" },
+    { "type": "INFO", "x": 17, "y": 7, "text":"It seems like theres a block in this room you could use to cross the lava, find a way in!" },
+    { "type": "INFO", "x": 27, "y": 7, "text":"It seems like theres a block in this room you could use to cross the lava, find a way in!" },
+
+    { "type": "KEY", "x": 22, "y": 12, "color": "GREEN" },
+    { "type": "KEY", "x": 14, "y": 10, "color": "GREEN" },
+    { "type": "KEY", "x": 22, "y": 5, "color": "GREEN" },
+    { "type": "KEY", "x": 1, "y": 16, "color": "YELLOW" },
+    { "type": "KEY", "x": 31, "y": 10, "color": "GREEN" },
+    { "type": "KEY", "x": 37, "y": 18, "color": "YELLOW" },
+
+    { "type": "CHIP_GRASS", "x": 20, "y": 26},
+
+    { "type": "DOOR", "x": 22, "y": 11, "color": "GREEN" },
+    { "type": "DOOR", "x": 16, "y": 8, "color": "YELLOW" },
+    { "type": "DOOR", "x": 22, "y": 22, "color": "GREEN" },
+    { "type": "DOOR", "x": 32, "y": 18, "color": "GREEN" },
+    { "type": "DOOR", "x": 28, "y": 8, "color": "YELLOW" },
+    { "type": "DOOR", "x": 13, "y": 17, "color": "GREEN" },
+
+    { "type": "TREASURE", "x": 10, "y": 8 },
+    { "type": "TREASURE", "x": 7, "y": 20 },
+    { "type": "TREASURE", "x": 35, "y": 18 },
+    { "type": "TREASURE", "x": 35, "y": 8 },
+
+    {"type":  "MONSTER", "x": 20, "y": 6},
+    {"type":  "MONSTER", "x": 14, "y": 13},
+    {"type":  "MONSTER", "x": 27, "y": 13},
+    {"type":  "MONSTER", "x": 20, "y": 17},
+    {"type":  "MONSTER", "x": 34, "y": 17},
+    {"type":  "MONSTER", "x": 14, "y": 20},
+    {"type":  "MONSTER", "x": 29, "y": 20},
+
+    {"type":  "PUSHABLE", "x": 11, "y": 8},
+    {"type":  "PUSHABLE", "x": 34, "y": 8},
+
+    { "type": "EXIT_LOCK", "x": 21, "y": 1 },
+    { "type": "EXIT_LOCK", "x": 21, "y": 2 },
+    { "type": "EXIT_LOCK", "x": 22, "y": 2 },
+    { "type": "EXIT_LOCK", "x": 23, "y": 1 },
+    { "type": "EXIT_LOCK", "x": 23, "y": 2 },
+
+    {"type":  "LAVA", "x": 19, "y": 4},
+    {"type":  "LAVA", "x": 20, "y": 4},
+    {"type":  "LAVA", "x": 21, "y": 4},
+    {"type":  "LAVA", "x": 22, "y": 4},
+    {"type":  "LAVA", "x": 23, "y": 4},
+    {"type":  "LAVA", "x": 24, "y": 4},
+    {"type":  "LAVA", "x": 25, "y": 4},
+
+    {"type":  "LAVA", "x": 19, "y": 3},
+    {"type":  "LAVA", "x": 20, "y": 3},
+    {"type":  "LAVA", "x": 21, "y": 3},
+    {"type":  "LAVA", "x": 22, "y": 3},
+    {"type":  "LAVA", "x": 23, "y": 3},
+    {"type":  "LAVA", "x": 24, "y": 3},
+    {"type":  "LAVA", "x": 25, "y": 3},
+
+    {"type":  "LAVA", "x": 19, "y": 2},
+    {"type":  "LAVA", "x": 20, "y": 2},
+    {"type":  "LAVA", "x": 24, "y": 2},
+    {"type":  "LAVA", "x": 25, "y": 2},
+
+    {"type":  "LAVA", "x": 19, "y": 1},
+    {"type":  "LAVA", "x": 20, "y": 1},
+    {"type":  "LAVA", "x": 24, "y": 1},
+    {"type":  "LAVA", "x": 25, "y": 1},
+
+    {"type":  "LAVA", "x": 20, "y": 11},
+    {"type":  "LAVA", "x": 21, "y": 11},
+    {"type":  "LAVA", "x": 23, "y": 11},
+    {"type":  "LAVA", "x": 24, "y": 11},
+
+    {"type":  "LAVA", "x": 20, "y": 12},
+    {"type":  "LAVA", "x": 24, "y": 12},
+
+    {"type":  "LAVA", "x": 20, "y": 13},
+    {"type":  "LAVA", "x": 24, "y": 13},
+
+    {"type":  "LAVA", "x": 20, "y": 14},
+    {"type":  "LAVA", "x": 24, "y": 14},
+
+    {"type":  "LAVA", "x": 20, "y": 15},
+    {"type":  "LAVA", "x": 21, "y": 15},
+    {"type":  "LAVA", "x": 22, "y": 15},
+    {"type":  "LAVA", "x": 23, "y": 15},
+    {"type":  "LAVA", "x": 24, "y": 15},
+
+    { "type": "CHAP", "x": 22, "y": 13 }
+  ]
+}
+
+
